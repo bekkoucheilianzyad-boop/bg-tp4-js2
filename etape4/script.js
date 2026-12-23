@@ -1,8 +1,5 @@
 "use strict";
 
-// TP4 Partie 2 : les numéros ci-dessous désignent les diapositives du TP fourni.
-// Le numéro des diapositives du cours magistral n'est pas présent dans le PDF reçu.
-
 // Étape 4 — Résumé du tableau (TP4, diapositives 32 à 45).
 const persons = [
     { nom: "nom-1", prenom: "prenom-1", points: 5 },
