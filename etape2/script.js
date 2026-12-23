@@ -1,11 +1,7 @@
 "use strict";
 
-// TP4 Partie 2 : les numéros ci-dessous désignent les diapositives du TP fourni.
-// Le numéro des diapositives du cours magistral n'est pas présent dans le PDF reçu.
-
 // Étape 2 — Insertion d'une ligne (TP4, diapositives 12 à 15).
-// DOM : getElementById récupère le corps du tableau (notion DOM à référencer
-// avec le numéro de slide du cours magistral si votre enseignant l'exige).
+// DOM : getElementById récupère le corps du tableau
 
 function doInsertRowTable(num, nom, prenom, points) {
     const tbody = document.querySelector("#persons_table tbody");
