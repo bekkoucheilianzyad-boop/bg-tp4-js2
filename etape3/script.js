@@ -1,8 +1,5 @@
 "use strict";
 
-// TP4 Partie 2 : les numéros ci-dessous désignent les diapositives du TP fourni.
-// Le numéro des diapositives du cours magistral n'est pas présent dans le PDF reçu.
-
 // Étape 3 — Initialisation depuis un tableau d'objets (TP4, diapositives 17 à 30).
 // Tableau d'objets : chaque personne possède un nom, un prénom et des points.
 const persons = [
