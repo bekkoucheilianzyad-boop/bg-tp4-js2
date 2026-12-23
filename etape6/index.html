@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TP4 JavaScript - Étape 6</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>TP4 JavaScript — CRUD Persons — Étape 6</h1>
+    <main id="table_container">
+<div id="form_container">
+    <div class="form-field">
+        <label for="input_nom">Nom:</label>
+        <input type="text" id="input_nom" autocomplete="off">
+    </div>
+    <div class="form-field">
+        <label for="input_prenom">Prénom:</label>
+        <input type="text" id="input_prenom" autocomplete="off">
+    </div>
+    <div class="form-field">
+        <label for="input_points">Points:</label>
+        <input type="number" id="input_points" min="0" step="any">
+    </div>
+    <button id="btn_add" class="btn-add">Ajouter</button>
+</div>
+<p id="message" role="status" aria-live="polite"></p>
+<div class="extra-tools">
+    <label for="search_name">Rechercher un nom :</label>
+    <input type="search" id="search_name" placeholder="Nom à rechercher">
+    <button id="btn_sort" class="btn-secondary">Trier par points ↑</button>
+    <button id="btn_select_all" class="btn-secondary">Tout sélectionner</button>
+</div>
+<table id="persons_table">
+    <thead>
+        <tr>
+            <th class="col_number">N°</th>
+            <th class="col_text">Nom</th>
+            <th class="col_text">Prénom</th>
+            <th class="col_points">Points</th>
+            <th class="col_chkbox">Select</th>
+        </tr>
+    </thead>
+    <tbody>
+    </tbody>
+</table>
+<div id="container_summary">
+    <p id="p1">0 ligne(s)</p>
+    <p id="p2"></p>
+    <p id="p3">Totale point(s)= 0</p>
+</div>
+<div id="container_btn">
+    <button id="btn_console" class="btn-consol">Console Tableau</button>
+    <button id="btn_delete" class="btn-del">Supprimer</button>
+</div>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
